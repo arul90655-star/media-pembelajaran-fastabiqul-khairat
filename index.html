@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media pembelajaran Fastabiqul Khairat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+  :root{--ink:#1a1245;--bg:#2a1b7a;--paper:#fffdf7;--lime:#b8f23a;--pink:#ff4f8b;--sky:#2bc4f5;--sun:#ffc933;--violet:#7c4dff;--display:'Baloo 2','Trebuchet MS',sans-serif;--body:'Nunito','Segoe UI',sans-serif;--arab:'Amiri','Traditional Arabic',serif}
+  *{box-sizing:border-box}
+  html{color-scheme:light}
+  body{margin:0;background:var(--bg);background-image:radial-gradient(circle at 12% 8%,#5b36d6 0,transparent 38%),radial-gradient(circle at 92% 30%,#ff4f8b55 0,transparent 32%),radial-gradient(circle at 20% 95%,#2bc4f544 0,transparent 35%);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+  h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+  :focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  .wrap{max-width:900px;margin:0 auto;padding:0 16px 64px}
+  .hero{padding:34px 0 8px;color:#fff;display:grid;gap:14px}
+  .tag{display:flex;gap:8px;flex-wrap:wrap}
+  .tag span{background:var(--lime);color:var(--ink);font-weight:800;font-size:.8rem;padding:4px 12px;border-radius:99px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  .tag span:nth-child(2){background:var(--sky)}
+  .tag span:nth-child(3){background:var(--pink);color:#fff}
+  .hero h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--sun);text-shadow:4px 4px 0 var(--ink)}
+  .hero p{margin:0;max-width:58ch;font-size:1.1rem;color:#e9e4ff}
+  .card{background:var(--paper);border:4px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ink);padding:20px;margin-top:24px}
+  .card>h2{font-size:1.6rem;margin-bottom:6px}
+  .sub{margin:0 0 14px;color:#4b4575}
+  .ayat{background:var(--ink);color:#fff;border-radius:18px;padding:18px;box-shadow:0 0 0 4px var(--sun)}
+  .ar{font-family:var(--arab);direction:rtl;unicode-bidi:isolate;font-size:clamp(1.6rem,4.8vw,2.3rem);line-height:2.1;text-align:right;color:var(--sun)}
+  .ayat p{margin:8px 0 0;color:#e9e4ff}
+  .ayat cite{display:block;margin-top:8px;font-weight:800;color:var(--lime);font-style:normal}
+  .goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+  .goals li{border:3px solid var(--ink);border-radius:16px;padding:12px 14px;font-weight:600}
+  .goals li:nth-child(1){background:#d8f6ff}.goals li:nth-child(2){background:#ffe3ee}.goals li:nth-child(3){background:#f0ffc4}
+  .goals b{display:block;font-family:var(--display);font-size:1.15rem}
+  .steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
+  .steps li::before{content:counter(s);flex:0 0 34px;height:34px;border-radius:50%;background:var(--violet);color:#fff;font-family:var(--display);font-weight:800;display:grid;place-items:center;border:3px solid var(--ink)}
+  .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:24px}
+  .door{display:grid;gap:10px;align-content:start;text-decoration:none;color:var(--ink);border:4px solid var(--ink);border-radius:22px;padding:22px;box-shadow:8px 8px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+  .door:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
+  .door:active{transform:translate(4px,4px);box-shadow:3px 3px 0 var(--ink)}
+  .door.a{background:var(--sky)}.door.b{background:var(--pink);color:#fff}
+  .door .n{font-family:var(--display);font-weight:800;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+  .door h2{font-size:2rem}
+  .door p{margin:0;font-weight:600}
+  .door .go{justify-self:start;background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:99px;padding:8px 22px;font-weight:800;box-shadow:4px 4px 0 var(--ink)}
+  .door.b .go{background:var(--lime)}
+  .pts{display:flex;gap:8px;flex-wrap:wrap}
+  .pts span{border:3px solid var(--ink);border-radius:99px;padding:2px 12px;font-weight:800;font-size:.85rem;background:#fff;color:var(--ink)}
+  .foot{margin-top:26px;color:#cfc6ff;font-size:.9rem;text-align:center}
+  .tw{overflow-x:auto;border:3px solid var(--ink);border-radius:14px;background:#fff;margin:8px 0 14px}
+  table.t{border-collapse:collapse;width:100%;min-width:520px;font-size:.95rem}
+  table.t th{background:var(--ink);color:#fff;text-align:left;padding:8px 10px;font-family:var(--display);font-weight:600}
+  table.t td{padding:7px 10px;border-top:2px solid #e3dcff;vertical-align:top}
+  table.t tr:nth-child(even) td{background:#f6f1ff}
+  table.t .ar{font-size:1.3rem;text-align:left;color:var(--ink);line-height:1.6}
+  details.key{border:3px solid var(--ink);border-radius:16px;background:#fff;padding:0}
+  details.key>summary{cursor:pointer;list-style:none;padding:14px 18px;font-family:var(--display);font-weight:800;font-size:1.2rem;background:var(--sun);border-radius:13px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+  details.key>summary::-webkit-details-marker{display:none}
+  details.key>summary::after{content:"Buka";background:var(--ink);color:#fff;border-radius:99px;padding:2px 14px;font-size:.85rem}
+  details.key[open]>summary{border-radius:13px 13px 0 0}
+  details.key[open]>summary::after{content:"Tutup"}
+  .keybody{padding:6px 18px 16px}
+  .keybody h3{margin:18px 0 4px;font-size:1.25rem}
+  .keybody h4{margin:14px 0 4px;font-size:1rem;font-family:var(--body);font-weight:800}
+  .pill{display:inline-block;background:var(--violet);color:#fff;border-radius:99px;padding:1px 10px;font-weight:800;font-size:.8rem;vertical-align:middle}
+  .keybody p,.keybody ul{margin:6px 0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="tag"><span>Media pembelajaran</span><span>PAI dan Budi Pekerti</span><span>Kelas XI</span></div>
+      <h1>Fastabiqul <em>Khairat</em></h1>
+      <p>Belajar berlomba dalam kebaikan dari QS. Al-Baqarah ayat 148 lewat dua LKPD interaktif. Pilih tugasmu di bawah, kerjakan, lalu kirim lembar jawabannya ke gurumu.</p>
+    </header>
+
+    <div class="doors">
+      <a class="door a" href="https://claude.ai/artifact/LFFb28zToVayRxQBkLw1w6">
+        <span class="n">Dikerjakan bersama tim</span>
+        <h2>LKPD Tugas Kelompok 1</h2>
+        <p>Empat misi seru: kode kata ayat, sortir kasus, tantangan kilat, dan rancang aksi kebaikan kelas.</p>
+        <div class="pts"><span>4 misi</span><span>100 poin</span></div>
+        <span class="go">Buka tugas kelompok</span>
+      </a>
+      <a class="door b" href="https://claude.ai/artifact/CVn8Tgx4oES71BT2GYq9Ly">
+        <span class="n">Dikerjakan sendiri</span>
+        <h2>LKPD Tugas Individu 1</h2>
+        <p>Tiga misi solo: kuis kilat, lengkapi kalimat, dan refleksi dirimu.</p>
+        <div class="pts"><span>3 misi</span><span>100 poin</span></div>
+        <span class="go">Buka tugas individu</span>
+      </a>
+    </div>
+
+    <section class="card">
+      <h2>Ayat inti</h2>
+      <p class="sub">Bacaan yang menjadi bahan semua tugas.</p>
+      <div class="ayat">
+        <div class="ar" lang="ar">وَلِكُلٍّ وِجْهَةٌ هُوَ مُوَلِّيهَا ۖ فَاسْتَبِقُوا الْخَيْرَاتِ ۚ أَيْنَ مَا تَكُونُوا يَأْتِ بِكُمُ اللَّهُ جَمِيعًا ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ</div>
+        <p>Dan bagi setiap umat ada kiblat yang dia menghadap kepadanya. Maka berlomba-lombalah kamu dalam kebaikan. Di mana saja kamu berada, pasti Allah akan mengumpulkan kamu semuanya (pada hari Kiamat). Sungguh, Allah Maha Kuasa atas segala sesuatu.</p>
+        <cite>QS. Al-Baqarah ayat 148</cite>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Target belajar</h2>
+      <p class="sub">Setelah mengerjakan kedua LKPD, kamu mampu:</p>
+      <ul class="goals">
+        <li><b>Membaca dan memahami</b>kata kunci serta arti QS. Al-Baqarah ayat 148.</li>
+        <li><b>Menganalisis</b>contoh sikap berlomba dalam kebaikan dan yang bukan.</li>
+        <li><b>Menerapkan</b>fastabiqul khairat dalam rencana aksi nyata di sekolah.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Cara belajar</h2>
+      <ol class="steps">
+        <li>Baca ayat inti di atas dengan teliti.</li>
+        <li>Kerjakan LKPD Tugas Kelompok 1 bersama timmu, lalu LKPD Tugas Individu 1 sendiri.</li>
+        <li>Buka tab Lembar Jawaban di setiap LKPD, tekan Salin lembar jawaban, lalu kirim ke gurumu.</li>
+      </ol>
+    </section>
+
+    <section class="card" id="kunci-card">
+      <h2>Kunci jawaban dan rubrik</h2>
+      <p class="sub">Bagian ini khusus dosen dan guru penilai. Isinya kunci kedua LKPD, rubrik penilaian, dan rumus nilai.</p>
+      <details class="key">
+        <summary>Lihat kunci jawaban</summary>
+        <div class="keybody" id="kunci"></div>
+      </details>
+    </section>
+    <p class="foot">Pendidikan Agama Islam dan Budi Pekerti, kelas XI</p>
+  </div>
+  <script>
+  (function(){
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var WORDS=[['فَاسْتَبِقُوا','berlomba-lombalah'],['الْخَيْرَاتِ','kebaikan-kebaikan'],['وِجْهَةٌ','arah yang dituju'],['جَمِيعًا','semuanya'],['قَدِيرٌ','Maha Kuasa']];
+  var CASES=[['Tim futsal kelas berlatih rutin dan bermain sportif demi meraih juara.',1,'Bersaing dengan latihan dan aturan yang jujur adalah lomba yang sehat.'],['Dina menyebar kabar bohong tentang Rani supaya Rani kalah lomba pidato.',0,'Menjatuhkan orang lain dengan hoaks adalah kezaliman, bukan lomba kebaikan.'],['Satu kelas berlomba menyetor hafalan juz 30 sambil saling menyimak.',1,'Semua berlomba meningkatkan amal dan saling membantu.'],['Bimo memamerkan sedekahnya di media sosial supaya dipuji banyak orang.',0,'Niat ingin dipuji adalah riya dan merusak keikhlasan.'],['Dua regu berebut paling dulu membersihkan masjid sekolah sambil saling membantu.',1,'Berebut berbuat baik dengan kerja sama sesuai pesan ayat.'],['Sinta menyontek agar mendapat nilai tertinggi di kelas.',0,'Cara curang tidak pernah termasuk kebaikan, walau hasilnya tampak bagus.']];
+  var SCR=[['SAKHLI','IKHLAS'],['FITSPOR','SPORTIF'],['BOASIKLORA','KOLABORASI'],['HAMIQATSI','ISTIQAMAH']];
+  var MCQ=[['Arti "فَاسْتَبِقُوا الْخَيْرَاتِ"','A','Berlomba-lombalah dalam kebaikan','Fastabiqul khairat berarti berlomba-lomba dalam kebaikan.'],['Yang dilombakan menurut ayat','C','Kualitas dan jumlah amal kebaikan','Yang dilombakan adalah amal kebaikan, bukan harta, popularitas, atau kemenangan semata.'],['Contoh sikap fastabiqul khairat di sekolah','B','Berlomba mengumpulkan donasi bencana secara jujur dan kompak','Hanya pilihan ini yang berlomba dalam kebaikan dengan cara jujur dan bekerja sama.'],['Pesan "Allah akan mengumpulkan kamu semuanya"','C','Semua manusia akan dikumpulkan Allah dan dimintai pertanggungjawaban','Semua manusia akan dikumpulkan Allah pada hari Kiamat, sehingga amal harus dipersiapkan.'],['Sikap yang paling merusak nilai berlomba','C','Riya dan iri hati','Riya dan iri hati menghilangkan keikhlasan dan membuat lomba menjadi permusuhan.']];
+  var FILLQ=[['Berlomba dalam kebaikan harus diniatkan secara ___ karena Allah.','ikhlas'],['Teman yang berprestasi kita anggap sebagai ___, bukan lawan yang harus dijatuhkan.','mitra'],['Menaati aturan dan menerima kekalahan dengan lapang dada menunjukkan sikap ___.','sportif']];
+  var RUB4=[['Kesesuaian dengan nilai fastabiqul khairat','Aksi jelas berupa lomba kebaikan dan terkait ayat','Aksi baik tetapi kaitan dengan ayat kurang jelas','Aksi tidak berkaitan dengan kebaikan atau ayat'],['Kejelasan langkah dan kelayakan','Langkah runtut, realistis, bisa dilakukan minggu ini','Langkah ada tetapi sebagian belum realistis','Langkah tidak jelas'],['Pembagian peran dan kerja sama','Semua anggota mendapat peran jelas','Sebagian anggota belum berperan','Peran tidak dibagi'],['Dampak dan keikhlasan niat','Dampak jelas, ada cara menjaga niat dan menghindari riya','Dampak jelas, keikhlasan disebut singkat','Dampak dan niat tidak dibahas']];
+  var RUBR=[['Ketepatan konsep','Mengaitkan refleksi dengan pesan ayat secara tepat','Menyebut ayat tetapi kaitannya umum','Tidak mengaitkan dengan ayat'],['Kejujuran dan aksi nyata','Kebaikan spesifik, langkah pertama konkret, hambatan jujur','Kebaikan jelas, langkah masih umum','Jawaban sangat singkat atau tidak personal']];
+  function table(head,rows){return '<div class="tw"><table class="t"><thead><tr>'+head.map(function(h){return '<th>'+h+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>'}
+  var rub=function(rows){return rows.map(function(r){return ['<b>'+r[0]+'</b>',r[1],r[2],r[3]]})};
+  document.getElementById('kunci').innerHTML=
+   '<h3>Kunci LKPD Tugas Kelompok 1 <span class="pill">60 poin otomatis</span></h3><p>Setiap jawaban benar bernilai 4 poin (15 soal).</p>'+
+   '<h4>Misi 1: Kode kata ayat</h4>'+table(['No','Kata Arab','Arti'],WORDS.map(function(w,i){return [i+1,'<span class="ar" lang="ar">'+w[0]+'</span>',w[1]]}))+
+   '<h4>Misi 2: Sortir kasus</h4>'+table(['No','Kasus','Kunci','Alasan'],CASES.map(function(c,i){return [i+1,esc(c[0]),c[1]?'Fastabiqul khairat':'Bukan',esc(c[2])]}))+
+   '<h4>Misi 3: Tantangan kilat</h4>'+table(['No','Huruf acak','Kata kunci'],SCR.map(function(s,i){return [i+1,s[0],s[1]]}))+
+   '<h4>Misi 4: Rubrik rancang aksi kebaikan <span class="pill">40 poin</span></h4>'+table(['Aspek','Sangat baik (10)','Baik (7)','Perlu bimbingan (4)'],rub(RUB4))+
+   '<h3>Kunci LKPD Tugas Individu 1 <span class="pill">80 poin otomatis</span></h3><p>Setiap jawaban benar bernilai 10 poin (8 soal).</p>'+
+   '<h4>Kuis kilat</h4>'+table(['No','Soal','Kunci','Pembahasan'],MCQ.map(function(m,i){return [i+1,esc(m[0]),m[1]+'. '+esc(m[2]),esc(m[3])]}))+
+   '<h4>Lengkapi kalimat</h4>'+table(['No','Kalimat','Kata kunci'],FILLQ.map(function(f,i){return [i+1,esc(f[0]),f[1]]}))+
+   '<h4>Refleksi diriku: rubrik <span class="pill">20 poin</span></h4>'+table(['Aspek','Baik (10)','Cukup (7)','Perlu bimbingan (4)'],rub(RUBR))+
+   '<h3>Rumus nilai</h3><ul><li>Nilai kelompok = soal benar Misi 1 sampai 3 x 4, ditambah rubrik Misi 4 (maksimal 100).</li><li>Nilai individu = soal benar kuis dan isian x 10, ditambah rubrik refleksi (maksimal 100).</li></ul>';
+  })();
+  </script>
+</body>
+</html>
